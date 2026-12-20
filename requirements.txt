@@ -6,3 +6,5 @@ matplotlib
 openpyxl
 xlsxwriter
 ipython
+requests
+pyproj
