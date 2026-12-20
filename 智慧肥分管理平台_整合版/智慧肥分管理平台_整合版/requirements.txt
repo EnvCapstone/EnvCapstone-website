@@ -1,0 +1,10 @@
+gradio==5.49.1
+python-docx
+pandas
+numpy
+matplotlib
+openpyxl
+xlsxwriter
+ipython
+requests
+pyproj
